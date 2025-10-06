@@ -1,0 +1,6 @@
+# Ignore build and autosave files
+slprj/
+*.autosave
+*.asv
+*.slxc
+*.mdl.r20*
